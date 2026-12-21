@@ -6,7 +6,7 @@ First-year Artificial Intelligence student at the University of Edinburgh | Pyth
 
 ## 🛠 Tech
 
-**Languages**: Python
+**Languages**: Python, html
 
 **Data & Analysis**: NumPy, Excel, Google Earth
 
@@ -14,6 +14,6 @@ First-year Artificial Intelligence student at the University of Edinburgh | Pyth
 
 **Testing**: Software testing, debugging, iterative refinement
 
-**Tools**: Git, GitHub, Microsoft Office, Photoshop,Capcut
+**Tools**: Git, GitHub, Microsoft Office, Photoshop, Capcut
 
 ## 🚀 Projects
