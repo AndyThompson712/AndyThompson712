@@ -19,3 +19,4 @@ First-year Artificial Intelligence student at the University of Edinburgh | Pyth
 ## 🚀 Projects
 
 ## 📫 Connect with me
+https://www.linkedin.com/in/ella-mow/
