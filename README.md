@@ -1,6 +1,8 @@
 # Hi, I'm Ella 👋
 
 I'm a first-year **AI student at the University of Edinburgh**.
+First-year Artificial Intelligence student at the University of Edinburgh | Python, NumPy, Data Analysis & Software Testing | Interested in Test Software Engine
+
 
 ## 🛠 Tech
 
