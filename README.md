@@ -17,3 +17,5 @@ First-year Artificial Intelligence student at the University of Edinburgh | Pyth
 **Tools**: Git, GitHub, Microsoft Office, Photoshop, Capcut
 
 ## 🚀 Projects
+
+## 📫 Connect with me
