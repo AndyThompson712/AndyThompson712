@@ -17,7 +17,7 @@ First-year Artificial Intelligence student at the University of Edinburgh | Pyth
 **Tools**: Git, GitHub, Microsoft Office, Photoshop, Capcut
 
 ## 🚀 Projects
-**Digital Billboard Finder | Personal Software Development Project**
+**Billboard Organizer | Personal Software Development Project**
 
 Python · Streamlit · JSON · GitHub
 
